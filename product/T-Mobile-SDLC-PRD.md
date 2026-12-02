@@ -189,4 +189,4 @@ Pro nejbližší jednání s Danem je potřeba vybrat vlastníka pilotní služb
 
 - [Klientské plátno pipeline](../diagrams/T-Mobile-pipeline-pro-klienta.excalidraw)
 - [Architektura C4](../diagrams/T-Mobile-SDLC-C4.excalidraw)
-- [Interaktivní HTML](https://petrsovadina.github.io/neoviia-tmobile-pipeline/)
+- [Interaktivní HTML](https://petrsovadina.github.io/neovia-tmobile-pipeline/)
